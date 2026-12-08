@@ -1,0 +1,35 @@
+/* Neon Night League — page frame: a dark stadium surround so the floodlit pitch glows. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #05070d;
+  color: #cfe8ff;
+  font-family: "Segoe UI", Verdana, Geneva, sans-serif;
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: radial-gradient(ellipse at 50% 38%, #101a2e 0%, #05070d 68%);
+}
+
+#pitch {
+  display: block;
+  width: min(1120px, 98vw);
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 64px rgba(64, 224, 255, 0.22), 0 0 140px rgba(255, 62, 220, 0.10);
+  background: #07130b;
+  cursor: crosshair;
+}
+
+#hint {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  color: #7fa6c9;
+}
